@@ -167,8 +167,8 @@ public partial class InstallerPage : ContentPage
 				string.Equals(r.Name, CatalogService.XemphAppName, StringComparison.OrdinalIgnoreCase))
 				?? await _catalog.GetXemphReleaseAsync();
 			if (!string.IsNullOrWhiteSpace(rel.TagName))
-				XemphHeroSubLabel.Text = $"{rel.TagName} · Tải trực tiếp từ R2";
-			await OpenAppAsync(rel, $"XemPhim · {rel.TagName} · R2");
+				XemphHeroSubLabel.Text = $"{rel.TagName} · Ứng dụng TV Samsung";
+			await OpenAppAsync(rel, $"XemPhim · {rel.TagName}");
 		}
 		catch (Exception ex)
 		{

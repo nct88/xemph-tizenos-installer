@@ -32,7 +32,7 @@ public sealed class CatalogService
 	{
 		string name = XemphAppName;
 		string version = "2.0.0";
-		string description = "Ứng dụng XemPhim chính thức cho Smart TV Samsung Tizen — tải trực tiếp từ Cloudflare R2, hỗ trợ phim 4K HDR, truyền hình và bóng đá.";
+		string description = "Ứng dụng XemPhim chính thức cho Smart TV Samsung Tizen — giao diện TV mượt mà, phim 4K HDR, truyền hình và bóng đá.";
 		string downloadUrl = XemphFallbackWgtUrl;
 		string fileName = "xemph-tv-samsung-tizen-2.0.0.wgt";
 		string appId = "xemphimtv1.XemphTV";

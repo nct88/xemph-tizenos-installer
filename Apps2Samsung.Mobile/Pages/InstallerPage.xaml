@@ -34,7 +34,7 @@
                         </Border>
                         <VerticalStackLayout Grid.Column="1" Spacing="2" VerticalOptions="Center">
                             <Label Text="XemPhim (xemph.im)" FontSize="15" FontAttributes="Bold" LineBreakMode="TailTruncation" />
-                            <Label x:Name="XemphHeroSubLabel" Text="Tải trực tiếp từ R2 · Samsung Tizen TV" FontSize="12"
+                            <Label x:Name="XemphHeroSubLabel" Text="Ứng dụng chính thức cho TV Samsung" FontSize="12"
                                    TextColor="{DynamicResource MutedColor}" LineBreakMode="TailTruncation" />
                         </VerticalStackLayout>
                         <Button Grid.Column="2" Text="Cài ngay" Clicked="OnXemphQuickInstallClicked"
